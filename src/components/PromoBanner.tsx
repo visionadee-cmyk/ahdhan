@@ -72,7 +72,7 @@ export default function PromoBanner({ location = 'home', position = 'top' }: Pro
   const currentBanner = banners[currentIndex];
 
   return (
-    <div className="relative w-full h-32 overflow-hidden bg-gradient-to-r from-[#0077b6] to-[#00b4d8]">
+    <div className="relative w-full h-32 overflow-hidden bg-gradient-to-r from-[#8B5CF6] to-[#A78BFA]">
       <AnimatePresence mode="wait">
         <motion.div
           key={currentIndex}

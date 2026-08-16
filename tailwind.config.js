@@ -12,20 +12,20 @@ export default {
         soft: '0 20px 45px rgba(15, 23, 42, 0.08)',
       },
       backgroundImage: {
-        'hero-glass': 'radial-gradient(circle at top right, rgba(125, 211, 252, 0.25), transparent 40%), linear-gradient(180deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.6))',
+        'hero-glass': 'radial-gradient(circle at top right, rgba(139, 92, 246, 0.25), transparent 40%), linear-gradient(180deg, rgba(30, 27, 75, 0.9), rgba(30, 27, 75, 0.6))',
       },
       colors: {
         brand: {
-          50: '#ecfeff',
-          100: '#cffafe',
-          200: '#a5f3fc',
-          300: '#67e8f9',
-          400: '#22d3ee',
-          500: '#06b6d4',
-          600: '#0891b2',
-          700: '#0e7490',
-          800: '#155e75',
-          900: '#164e63'
+          50: '#F5F3FF',
+          100: '#EDE9FE',
+          200: '#DDD6FE',
+          300: '#C4B5FD',
+          400: '#A78BFA',
+          500: '#8B5CF6',
+          600: '#7C3AED',
+          700: '#6D28D9',
+          800: '#5B21B6',
+          900: '#4C1D95'
         }
       }
     },

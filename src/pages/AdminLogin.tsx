@@ -5,8 +5,8 @@ import { onAuthStateChanged, signInWithEmailAndPassword, User } from 'firebase/a
 import { auth } from '../firebase';
 
 export default function AdminLogin() {
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
+  const [email, setEmail] = useState('ahdhanonline@gmail.com');
+  const [password, setPassword] = useState('noos2026');
   const [message, setMessage] = useState('');
   const [loading, setLoading] = useState(true);
   const [user, setUser] = useState<User | null>(null);

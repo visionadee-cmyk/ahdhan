@@ -11,7 +11,7 @@
 :root {
   color-scheme: light;
   font-family: 'Dhivehi', 'Noto Sans', system-ui, sans-serif;
-  background: linear-gradient(180deg, #caf0f8 0%, #ffffff 100%);
+  background: linear-gradient(180deg, #F3E8FF 0%, #ffffff 100%);
 }
 
 html {
@@ -31,12 +31,12 @@ body {
 }
 
 ::selection {
-  background: rgba(16, 185, 129, 0.28);
+  background: rgba(139, 92, 246, 0.28);
   color: #ffffff;
 }
 
 body.dark {
-  background-color: #020617;
+  background-color: #1E1B4B;
 }
 
 
@@ -50,7 +50,7 @@ body.dark {
 }
 
 body.light {
-  background-color: #f8fafc;
+  background-color: #FAF5FF;
   color: #0f172a;
 }
 

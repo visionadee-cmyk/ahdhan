@@ -48,11 +48,11 @@ export default function JobCard({ job, onClick }: JobCardProps) {
   
   // Generate a consistent color based on job id
   const colors = [
-    'from-[#caf0f8] to-[#90e0ef]',
-    'from-[#caf0f8] to-[#00b4d8]',
-    'from-[#90e0ef] to-[#00b4d8]',
-    'from-[#caf0f8] to-[#0077b6]',
-    'from-[#90e0ef] to-[#0077b6]',
+    'from-[#F3E8FF] to-[#E9D5FF]',
+    'from-[#F3E8FF] to-[#C4B5FD]',
+    'from-[#E9D5FF] to-[#C4B5FD]',
+    'from-[#F3E8FF] to-[#8B5CF6]',
+    'from-[#E9D5FF] to-[#8B5CF6]',
   ];
   const colorIndex = job.id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0) % colors.length;
   const bgColor = colors[colorIndex];
@@ -84,12 +84,12 @@ export default function JobCard({ job, onClick }: JobCardProps) {
     <motion.article
       whileHover={{ y: -6, scale: 1.02 }}
       transition={{ duration: 0.3 }}
-      className={`group relative overflow-hidden rounded-2xl border-2 border-[#0077b6] bg-white shadow-xl cursor-pointer`}
+      className={`group relative overflow-hidden rounded-2xl border-2 border-[#8B5CF6] bg-white shadow-xl cursor-pointer`}
       onClick={onClick}
       dir="ltr"
     >
       {/* Top accent line */}
-      <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#00b4d8] to-[#0077b6]" />
+      <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#A78BFA] to-[#8B5CF6]" />
 
       {/* Storyset Illustration Background */}
       <div className="absolute right-0 top-0 w-40 h-40 opacity-20">
@@ -110,25 +110,25 @@ export default function JobCard({ job, onClick }: JobCardProps) {
                   <img
                     src={companyLogo}
                     alt={job.company}
-                    className="relative w-12 h-12 object-contain flex-shrink-0 rounded-lg bg-white p-1.5 border border-[#0077b6] shadow-md"
+                    className="relative w-12 h-12 object-contain flex-shrink-0 rounded-lg bg-white p-1.5 border border-[#8B5CF6] shadow-md"
                   />
                 </div>
               ) : (
-                <div className="relative flex-shrink-0 w-12 h-12 rounded-lg bg-gradient-to-br from-[#0077b6] to-[#00b4d8] flex items-center justify-center border border-[#0077b6] shadow-md">
+                <div className="relative flex-shrink-0 w-12 h-12 rounded-lg bg-gradient-to-br from-[#8B5CF6] to-[#A78BFA] flex items-center justify-center border border-[#8B5CF6] shadow-md">
                   <span className="text-white font-bold text-sm">
                     {job.company.split(' ').map(word => word[0]).join('').substring(0, 2).toUpperCase()}
                   </span>
                 </div>
               )}
               <div className="flex-1 min-w-0 text-left">
-                <h3 className="text-base font-extrabold text-[#0077b6] transition group-hover:text-[#00b4d8] line-clamp-2 leading-tight text-left">
+                <h3 className="text-base font-extrabold text-[#8B5CF6] transition group-hover:text-[#A78BFA] line-clamp-2 leading-tight text-left">
                   {job.title}
                 </h3>
                 <p className="mt-1 text-sm font-bold text-[#005f73] text-left">{job.company}</p>
               </div>
             </div>
             <div className="flex-shrink-0">
-              <span className="inline-flex items-center rounded-full bg-[#0077b6] px-2.5 py-1 text-xs font-bold text-white shadow-md">
+              <span className="inline-flex items-center rounded-full bg-[#8B5CF6] px-2.5 py-1 text-xs font-bold text-white shadow-md">
                 {relativeTime}
               </span>
             </div>
@@ -140,11 +140,11 @@ export default function JobCard({ job, onClick }: JobCardProps) {
           </p>
 
           {/* Footer */}
-          <div className="flex items-center justify-between pt-3 border-t border-[#0077b6]">
-            <div className="flex items-center gap-2 text-xs font-bold text-[#0077b6]">
+          <div className="flex items-center justify-between pt-3 border-t border-[#8B5CF6]">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#8B5CF6]">
               <span>{job.source}</span>
             </div>
-            <div className="flex items-center gap-1.5 text-xs font-bold text-[#0077b6]">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-[#8B5CF6]">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>

@@ -40,12 +40,12 @@ export default function ArticleCard({ article }: { article: Article }) {
     <motion.article
       whileHover={{ y: -6 }}
       transition={{ duration: 0.25 }}
-      className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft text-right"
+      className="group overflow-hidden rounded-2xl border border-[#E9D5FF] bg-white shadow-soft text-right"
     >
       <Link to={`/article/${article.id}`} className="block">
         <div className="relative h-48 overflow-hidden bg-slate-100 sm:h-56">
           <img src={article.image} alt={article.title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-          <span className="absolute left-4 top-4 rounded-full bg-sky-600/95 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-white shadow-soft">
+          <span className="absolute left-4 top-4 rounded-full bg-[#8B5CF6]/95 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-white shadow-soft">
             {getCategoryTitle(article.category)}
           </span>
         </div>
@@ -56,7 +56,7 @@ export default function ArticleCard({ article }: { article: Article }) {
           <span>{article.readingTime}</span>
         </div>
         <Link to={`/article/${article.id}`} className="block">
-          <h3 className="text-lg font-bold text-slate-900 transition group-hover:text-sky-700 line-clamp-2">{article.title}</h3>
+          <h3 className="text-lg font-bold text-slate-900 transition group-hover:text-[#8B5CF6] line-clamp-2">{article.title}</h3>
           <p className="mt-1 text-sm leading-6 text-slate-600 line-clamp-2">{article.excerpt}</p>
         </Link>
         <div className="flex items-center justify-between text-xs text-slate-400 mt-2">

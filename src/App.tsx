@@ -12,7 +12,6 @@ import ArticlePage from './pages/ArticlePage';
 import AdminLogin from './pages/AdminLogin';
 import AdminDashboard from './pages/AdminDashboard';
 import ImageGenerator from './pages/ImageGenerator';
-import Jobs from './pages/Jobs';
 import Weather from './pages/Weather';
 import Terms from './pages/Terms';
 import Privacy from './pages/Privacy';
@@ -124,16 +123,15 @@ function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#caf0f8] text-slate-800">
+    <div className="min-h-screen bg-[#F3E8FF] text-slate-800">
       <AdBanner />
       <NewsTicker />
       <DesktopNav language={language} setLanguage={setLanguage} />
       <MobileNav language={language} setLanguage={setLanguage} />
-      <BottomNav 
+      <BottomNav
         links={[
           { label: language === 'en' ? 'Home' : 'މައި ޞަފްޙާ', path: '/', icon: '🏠' },
           { label: language === 'en' ? 'Categories' : 'ބައިތައް', path: '/categories', icon: '📂' },
-          { label: language === 'en' ? 'Jobs' : 'ވަޒީފާ', path: '/jobs', icon: '💼' },
           { label: language === 'en' ? 'Weather' : 'މޫސުން', path: '/weather', icon: '🌤️' },
           { label: language === 'en' ? 'Videos' : 'ވީޑިއޯތައް', path: '/videos', icon: '🎬' },
           { label: language === 'en' ? 'Profile' : 'ޕްރޮފައިލް', path: '/profile', icon: '👤' },
@@ -157,7 +155,6 @@ function App() {
             <Route path="/notifications" element={<Notifications />} />
             <Route path="/profile" element={<Profile />} />
             <Route path="/article/:id" element={<ArticlePage />} />
-            <Route path="/jobs" element={<Jobs />} />
             <Route path="/weather" element={<Weather />} />
             <Route path="/terms" element={<Terms />} />
             <Route path="/privacy" element={<Privacy />} />

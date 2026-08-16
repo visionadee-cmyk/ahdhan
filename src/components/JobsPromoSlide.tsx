@@ -81,7 +81,7 @@ export default function JobsPromoSlide() {
   return (
     <Link to="/jobs" className="block">
       <motion.div 
-        className="relative w-full h-32 md:h-40 bg-gradient-to-r from-emerald-600 to-teal-700 rounded-2xl overflow-hidden shadow-lg cursor-pointer hover:shadow-xl transition-shadow"
+        className="relative w-full h-32 md:h-40 bg-gradient-to-r from-[#8B5CF6] to-[#7C3AED] rounded-2xl overflow-hidden shadow-lg cursor-pointer hover:shadow-xl transition-shadow"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
         whileHover={{ scale: 1.02 }}
@@ -116,14 +116,14 @@ export default function JobsPromoSlide() {
                         <span className="text-[9px] md:text-[10px] font-bold uppercase tracking-wider bg-white/20 px-1.5 py-0.5 rounded-full">
                           New Job
                         </span>
-                        <span className="text-[9px] md:text-[10px] text-emerald-100">
+                        <span className="text-[9px] md:text-[10px] text-purple-100">
                           {getRelativeTime(job.postedDate)}
                         </span>
                       </div>
                       <h3 className="text-xs md:text-base font-bold mb-0.5 line-clamp-1">
                         {job.title}
                       </h3>
-                      <p className="text-[10px] md:text-xs text-emerald-100">
+                      <p className="text-[10px] md:text-xs text-purple-100">
                         {job.company}
                       </p>
                     </div>

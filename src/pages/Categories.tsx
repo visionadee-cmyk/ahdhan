@@ -86,20 +86,20 @@ export default function Categories() {
   };
 
   const categoryColors: Record<string, string> = {
-    local: 'from-[#0077b6] to-[#00b4d8]',
-    politics: 'from-[#00b4d8] to-[#90e0ef]',
-    sports: 'from-[#90e0ef] to-[#caf0f8]',
-    islamic: 'from-[#0077b6] to-[#90e0ef]',
-    business: 'from-[#00b4d8] to-[#0077b6]',
-    technology: 'from-[#90e0ef] to-[#00b4d8]',
-    world: 'from-[#0077b6] to-[#caf0f8]',
-    entertainment: 'from-[#00b4d8] to-[#90e0ef]',
-    health: 'from-[#90e0ef] to-[#0077b6]',
-    education: 'from-[#caf0f8] to-[#00b4d8]'
+    local: 'from-[#8B5CF6] to-[#A78BFA]',
+    politics: 'from-[#A78BFA] to-[#C4B5FD]',
+    sports: 'from-[#C4B5FD] to-[#DDD6FE]',
+    islamic: 'from-[#8B5CF6] to-[#C4B5FD]',
+    business: 'from-[#A78BFA] to-[#8B5CF6]',
+    technology: 'from-[#C4B5FD] to-[#A78BFA]',
+    world: 'from-[#8B5CF6] to-[#DDD6FE]',
+    entertainment: 'from-[#A78BFA] to-[#C4B5FD]',
+    health: 'from-[#C4B5FD] to-[#8B5CF6]',
+    education: 'from-[#DDD6FE] to-[#A78BFA]'
   };
 
   return (
-    <motion.section className="min-h-screen bg-gradient-to-br from-[#caf0f8] via-white to-[#90e0ef] pt-24 text-right" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}>
+    <motion.section className="min-h-screen bg-gradient-to-br from-[#F3E8FF] via-white to-[#E9D5FF] pt-24 text-right" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}>
       <div className="mx-auto max-w-[1600px] px-4 lg:px-6">
         <div className="hidden lg:block">
           <PromoBanner location="category" position="top" />
@@ -112,16 +112,16 @@ export default function Categories() {
               <div className="mb-8 rounded-2xl border border-[#90e0ef] bg-white/95 backdrop-blur-sm p-6 shadow-lg">
                 <div className="flex items-center justify-between gap-4">
                   <div className="flex items-center gap-4">
-                    <div className={`flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br ${categoryColors[selectedCategory.id] || 'from-[#0077b6] to-[#00b4d8]'} text-3xl shadow-lg`}>
+                    <div className={`flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br ${categoryColors[selectedCategory.id] || 'from-[#8B5CF6] to-[#A78BFA]'} text-3xl shadow-lg`}>
                       {categoryIcons[selectedCategory.id] || '📰'}
                     </div>
                     <div>
-                      <p className="text-xs uppercase tracking-[0.2em] text-[#00b4d8]">ބައި</p>
-                      <h2 className="mt-1 text-3xl font-bold text-[#0077b6]">{selectedCategory.title}</h2>
+                      <p className="text-xs uppercase tracking-[0.2em] text-[#A78BFA]">ބައި</p>
+                      <h2 className="mt-1 text-3xl font-bold text-[#8B5CF6]">{selectedCategory.title}</h2>
                     </div>
                   </div>
-                  <div className="rounded-full bg-[#caf0f8] px-4 py-2">
-                    <p className="text-sm font-semibold text-[#0077b6]">{articles.length} ޚަބަރު</p>
+                  <div className="rounded-full bg-[#F3E8FF] px-4 py-2">
+                    <p className="text-sm font-semibold text-[#8B5CF6]">{articles.length} ޚަބަރު</p>
                   </div>
                 </div>
               </div>
@@ -129,8 +129,8 @@ export default function Categories() {
               {loading ? (
                 <div className="flex items-center justify-center py-12">
                   <div className="text-center">
-                    <div className="mx-auto mb-4 h-12 w-12 animate-spin rounded-full border-4 border-[#90e0ef] border-t-[#0077b6]" />
-                    <p className="text-[#00b4d8]">ލޯޑް ވަނީ...</p>
+                    <div className="mx-auto mb-4 h-12 w-12 animate-spin rounded-full border-4 border-[#E9D5FF] border-t-[#8B5CF6]" />
+                    <p className="text-[#A78BFA]">ލޯޑް ވަނީ...</p>
                   </div>
                 </div>
               ) : articles.length > 0 ? (
@@ -144,7 +144,7 @@ export default function Categories() {
                     >
                       <Link 
                         to={`/article/${article.id}`}
-                        className="group block overflow-hidden rounded-2xl border border-[#90e0ef] bg-white/95 backdrop-blur-sm shadow-lg transition hover:shadow-xl hover:border-[#00b4d8]"
+                        className="group block overflow-hidden rounded-2xl border border-[#E9D5FF] bg-white/95 backdrop-blur-sm shadow-lg transition hover:shadow-xl hover:border-[#A78BFA]"
                       >
                         {article.image && (
                           <div className="relative h-48 overflow-hidden">
@@ -157,14 +157,14 @@ export default function Categories() {
                           </div>
                         )}
                         <div className="p-5">
-                          <span className="inline-block rounded-full bg-[#caf0f8] px-3 py-1 text-xs font-semibold text-[#0077b6]">
+                          <span className="inline-block rounded-full bg-[#F3E8FF] px-3 py-1 text-xs font-semibold text-[#8B5CF6]">
                             {getRelativeTime(article.publishedAt)}
                           </span>
-                          <h3 className="mt-3 text-lg font-bold text-[#0077b6] line-clamp-2 group-hover:text-[#00b4d8] transition">
+                          <h3 className="mt-3 text-lg font-bold text-[#8B5CF6] line-clamp-2 group-hover:text-[#A78BFA] transition">
                             {article.title}
                           </h3>
                           {article.excerpt && (
-                            <p className="mt-2 text-sm text-[#00b4d8] line-clamp-2">
+                            <p className="mt-2 text-sm text-[#A78BFA] line-clamp-2">
                               {article.excerpt}
                             </p>
                           )}
@@ -174,13 +174,13 @@ export default function Categories() {
                   ))}
                 </div>
               ) : (
-                <div className="flex flex-col items-center justify-center rounded-2xl border border-[#90e0ef] bg-white/95 backdrop-blur-sm p-12 text-center shadow-lg">
+                <div className="flex flex-col items-center justify-center rounded-2xl border border-[#E9D5FF] bg-white/95 backdrop-blur-sm p-12 text-center shadow-lg">
                   <div className="mb-4 text-6xl">📭</div>
-                  <h3 className="text-xl font-bold text-[#0077b6]">މި ބައިގައި ޚަބަރު ނެތް</h3>
-                  <p className="mt-2 text-[#00b4d8]">އެހެންވެސް އެހެން ބައެއް ބަލާލައްވާ</p>
+                  <h3 className="text-xl font-bold text-[#8B5CF6]">މި ބައިގައި ޚަބަރު ނެތް</h3>
+                  <p className="mt-2 text-[#A78BFA]">އެހެންވެސް އެހެން ބައެއް ބަލާލައްވާ</p>
                   <Link 
                     to="/categories"
-                    className="mt-4 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#00b4d8] to-[#0077b6] px-6 py-3 text-sm font-semibold text-white transition hover:shadow-lg"
+                    className="mt-4 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#A78BFA] to-[#8B5CF6] px-6 py-3 text-sm font-semibold text-white transition hover:shadow-lg"
                   >
                     ހުރިހާ ބައިތައް ބަލާ
                   </Link>
@@ -190,11 +190,11 @@ export default function Categories() {
           ) : (
             <div>
               {/* All Categories Header */}
-              <div className="mb-8 rounded-2xl border border-[#90e0ef] bg-white/95 backdrop-blur-sm p-6 shadow-lg">
+              <div className="mb-8 rounded-2xl border border-[#E9D5FF] bg-white/95 backdrop-blur-sm p-6 shadow-lg">
                 <div className="flex flex-wrap items-center justify-between gap-4">
                   <div>
-                    <p className="text-xs uppercase tracking-[0.2em] text-[#00b4d8]">ހުރިހާ ބައިތައް</p>
-                    <h2 className="mt-1 text-3xl font-bold text-[#0077b6]">ޚަބަރު ބައިތައް</h2>
+                    <p className="text-xs uppercase tracking-[0.2em] text-[#A78BFA]">ހުރިހާ ބައިތައް</p>
+                    <h2 className="mt-1 text-3xl font-bold text-[#8B5CF6]">ޚަބަރު ބައިތައް</h2>
                   </div>
                 </div>
               </div>
@@ -210,9 +210,9 @@ export default function Categories() {
                   >
                     <Link 
                       to={`/categories/${category.id}`}
-                      className="group block overflow-hidden rounded-2xl border border-[#90e0ef] bg-white/95 backdrop-blur-sm shadow-lg transition hover:shadow-xl hover:border-[#00b4d8]"
+                      className="group block overflow-hidden rounded-2xl border border-[#E9D5FF] bg-white/95 backdrop-blur-sm shadow-lg transition hover:shadow-xl hover:border-[#A78BFA]"
                     >
-                      <div className={`relative h-32 bg-gradient-to-br ${categoryColors[category.id] || 'from-[#0077b6] to-[#00b4d8]'} p-6`}>
+                      <div className={`relative h-32 bg-gradient-to-br ${categoryColors[category.id] || 'from-[#8B5CF6] to-[#A78BFA]'} p-6`}>
                         <div className="absolute right-4 top-4 text-5xl opacity-20 group-hover:opacity-30 transition">
                           {categoryIcons[category.id] || '📰'}
                         </div>
@@ -223,10 +223,10 @@ export default function Categories() {
                         </div>
                       </div>
                       <div className="p-5">
-                        <h3 className="text-lg font-bold text-[#0077b6] group-hover:text-[#00b4d8] transition">
+                        <h3 className="text-lg font-bold text-[#8B5CF6] group-hover:text-[#A78BFA] transition">
                           {category.title}
                         </h3>
-                        <div className="mt-2 flex items-center gap-2 text-sm text-[#00b4d8]">
+                        <div className="mt-2 flex items-center gap-2 text-sm text-[#A78BFA]">
                           <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                           </svg>
