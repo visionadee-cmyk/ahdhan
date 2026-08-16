@@ -79,18 +79,10 @@ export default function Notifications() {
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-xs uppercase tracking-[0.24em] text-emerald-600">ނޮޓިފިކޭޝަންތައް</p>
-            <h2 className="mt-2 text-3xl font-bold text-slate-900">ހަވާ ނޫސް ނޮޓިފިކޭޝަންތައް</h2>
+            <p className="text-xs uppercase tracking-[0.24em] text-[#8B5CF6]">ނޮޓިފިކޭޝަންތައް</p>
+            <h2 className="mt-2 text-3xl font-bold text-slate-900">އަށްދަން ނޮޓިފިކޭޝަންތައް</h2>
           </div>
-          <div className="flex gap-2">
-            <button 
-              onClick={() => navigate('/admin/dashboard')}
-              className="rounded-full bg-slate-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-slate-700"
-            >
-              އެޑްމިން ޑޭޝްބޯޑް
-            </button>
-            <button className="rounded-full bg-emerald-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-emerald-700">ކިޔާފައިވާ ކަމަށް މާރކް ކުރޭ</button>
-          </div>
+          <button className="rounded-full bg-[#8B5CF6] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#7C3AED]">ކިޔާފައިވާ ކަމަށް މާރކް ކުރޭ</button>
         </div>
         <div className="mt-8 space-y-4">
           {loading ? (
